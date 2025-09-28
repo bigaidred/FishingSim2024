@@ -1,0 +1,197 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\aherr\\Desktop\\VisualStudio Games\\FishingSim2024\\FishingSimulator2024\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A183668D-86FD-4A26-A324-71471A8FEB03}|BaseGame\\BaseGame.vcxproj|C:\\Users\\aherr\\Desktop\\VisualStudio Games\\FishingSim2024\\FishingSimulator2024\\BaseGame\\DayLevel.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A183668D-86FD-4A26-A324-71471A8FEB03}|BaseGame\\BaseGame.vcxproj|solutionrelative:BaseGame\\DayLevel.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A183668D-86FD-4A26-A324-71471A8FEB03}|BaseGame\\BaseGame.vcxproj|C:\\Users\\aherr\\Desktop\\VisualStudio Games\\FishingSim2024\\FishingSimulator2024\\BaseGame\\DayLevel.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A183668D-86FD-4A26-A324-71471A8FEB03}|BaseGame\\BaseGame.vcxproj|solutionrelative:BaseGame\\DayLevel.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A183668D-86FD-4A26-A324-71471A8FEB03}|BaseGame\\BaseGame.vcxproj|C:\\Users\\aherr\\Desktop\\VisualStudio Games\\FishingSim2024\\FishingSimulator2024\\BaseGame\\Dialogue.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A183668D-86FD-4A26-A324-71471A8FEB03}|BaseGame\\BaseGame.vcxproj|solutionrelative:BaseGame\\Dialogue.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A183668D-86FD-4A26-A324-71471A8FEB03}|BaseGame\\BaseGame.vcxproj|C:\\Users\\aherr\\Desktop\\VisualStudio Games\\FishingSim2024\\FishingSimulator2024\\BaseGame\\Character.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A183668D-86FD-4A26-A324-71471A8FEB03}|BaseGame\\BaseGame.vcxproj|solutionrelative:BaseGame\\Character.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A183668D-86FD-4A26-A324-71471A8FEB03}|BaseGame\\BaseGame.vcxproj|C:\\Users\\aherr\\Desktop\\VisualStudio Games\\FishingSim2024\\FishingSimulator2024\\BaseGame\\Character.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A183668D-86FD-4A26-A324-71471A8FEB03}|BaseGame\\BaseGame.vcxproj|solutionrelative:BaseGame\\Character.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A183668D-86FD-4A26-A324-71471A8FEB03}|BaseGame\\BaseGame.vcxproj|C:\\Users\\aherr\\Desktop\\VisualStudio Games\\FishingSim2024\\FishingSimulator2024\\BaseGame\\Menu.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A183668D-86FD-4A26-A324-71471A8FEB03}|BaseGame\\BaseGame.vcxproj|solutionrelative:BaseGame\\Menu.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A183668D-86FD-4A26-A324-71471A8FEB03}|BaseGame\\BaseGame.vcxproj|C:\\Users\\aherr\\Desktop\\VisualStudio Games\\FishingSim2024\\FishingSimulator2024\\BaseGame\\Cursor.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A183668D-86FD-4A26-A324-71471A8FEB03}|BaseGame\\BaseGame.vcxproj|solutionrelative:BaseGame\\Cursor.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A183668D-86FD-4A26-A324-71471A8FEB03}|BaseGame\\BaseGame.vcxproj|C:\\Users\\aherr\\Desktop\\VisualStudio Games\\FishingSim2024\\FishingSimulator2024\\BaseGame\\Player.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A183668D-86FD-4A26-A324-71471A8FEB03}|BaseGame\\BaseGame.vcxproj|solutionrelative:BaseGame\\Player.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A183668D-86FD-4A26-A324-71471A8FEB03}|BaseGame\\BaseGame.vcxproj|C:\\Users\\aherr\\Desktop\\VisualStudio Games\\FishingSim2024\\FishingSimulator2024\\BaseGame\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A183668D-86FD-4A26-A324-71471A8FEB03}|BaseGame\\BaseGame.vcxproj|solutionrelative:BaseGame\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A183668D-86FD-4A26-A324-71471A8FEB03}|BaseGame\\BaseGame.vcxproj|C:\\Users\\aherr\\Desktop\\VisualStudio Games\\FishingSim2024\\FishingSimulator2024\\BaseGame\\Background.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A183668D-86FD-4A26-A324-71471A8FEB03}|BaseGame\\BaseGame.vcxproj|solutionrelative:BaseGame\\Background.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A183668D-86FD-4A26-A324-71471A8FEB03}|BaseGame\\BaseGame.vcxproj|C:\\Users\\aherr\\Desktop\\VisualStudio Games\\FishingSim2024\\FishingSimulator2024\\BaseGame\\Background.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A183668D-86FD-4A26-A324-71471A8FEB03}|BaseGame\\BaseGame.vcxproj|solutionrelative:BaseGame\\Background.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Character.h",
+              "DocumentMoniker": "C:\\Users\\aherr\\Desktop\\VisualStudio Games\\FishingSim2024\\FishingSimulator2024\\BaseGame\\Character.h",
+              "RelativeDocumentMoniker": "BaseGame\\Character.h",
+              "ToolTip": "C:\\Users\\aherr\\Desktop\\VisualStudio Games\\FishingSim2024\\FishingSimulator2024\\BaseGame\\Character.h",
+              "RelativeToolTip": "BaseGame\\Character.h",
+              "ViewState": "AgIAABsAAAAAAAAAAAAYwB8AAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-09-25T10:37:42.289Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Cursor.h",
+              "DocumentMoniker": "C:\\Users\\aherr\\Desktop\\VisualStudio Games\\FishingSim2024\\FishingSimulator2024\\BaseGame\\Cursor.h",
+              "RelativeDocumentMoniker": "BaseGame\\Cursor.h",
+              "ToolTip": "C:\\Users\\aherr\\Desktop\\VisualStudio Games\\FishingSim2024\\FishingSimulator2024\\BaseGame\\Cursor.h",
+              "RelativeToolTip": "BaseGame\\Cursor.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-09-19T14:44:05.39Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Menu.cpp",
+              "DocumentMoniker": "C:\\Users\\aherr\\Desktop\\VisualStudio Games\\FishingSim2024\\FishingSimulator2024\\BaseGame\\Menu.cpp",
+              "RelativeDocumentMoniker": "BaseGame\\Menu.cpp",
+              "ToolTip": "C:\\Users\\aherr\\Desktop\\VisualStudio Games\\FishingSim2024\\FishingSimulator2024\\BaseGame\\Menu.cpp",
+              "RelativeToolTip": "BaseGame\\Menu.cpp",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABsAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-09-19T12:44:28.93Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "main.cpp",
+              "DocumentMoniker": "C:\\Users\\aherr\\Desktop\\VisualStudio Games\\FishingSim2024\\FishingSimulator2024\\BaseGame\\main.cpp",
+              "RelativeDocumentMoniker": "BaseGame\\main.cpp",
+              "ToolTip": "C:\\Users\\aherr\\Desktop\\VisualStudio Games\\FishingSim2024\\FishingSimulator2024\\BaseGame\\main.cpp",
+              "RelativeToolTip": "BaseGame\\main.cpp",
+              "ViewState": "AgIAAIIAAAAAAAAAAAAAAIYAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-09-18T14:32:10.643Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DayLevel.h",
+              "DocumentMoniker": "C:\\Users\\aherr\\Desktop\\VisualStudio Games\\FishingSim2024\\FishingSimulator2024\\BaseGame\\DayLevel.h",
+              "RelativeDocumentMoniker": "BaseGame\\DayLevel.h",
+              "ToolTip": "C:\\Users\\aherr\\Desktop\\VisualStudio Games\\FishingSim2024\\FishingSimulator2024\\BaseGame\\DayLevel.h",
+              "RelativeToolTip": "BaseGame\\DayLevel.h",
+              "ViewState": "AgIAABQAAAAAAAAAAAAYwCEAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-08-13T11:42:02.255Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DayLevel.cpp",
+              "DocumentMoniker": "C:\\Users\\aherr\\Desktop\\VisualStudio Games\\FishingSim2024\\FishingSimulator2024\\BaseGame\\DayLevel.cpp",
+              "RelativeDocumentMoniker": "BaseGame\\DayLevel.cpp",
+              "ToolTip": "C:\\Users\\aherr\\Desktop\\VisualStudio Games\\FishingSim2024\\FishingSimulator2024\\BaseGame\\DayLevel.cpp",
+              "RelativeToolTip": "BaseGame\\DayLevel.cpp",
+              "ViewState": "AgIAAFADAAAAAAAAAAAAAGIDAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-08-12T21:58:06.583Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Player.cpp",
+              "DocumentMoniker": "C:\\Users\\aherr\\Desktop\\VisualStudio Games\\FishingSim2024\\FishingSimulator2024\\BaseGame\\Player.cpp",
+              "RelativeDocumentMoniker": "BaseGame\\Player.cpp",
+              "ToolTip": "C:\\Users\\aherr\\Desktop\\VisualStudio Games\\FishingSim2024\\FishingSimulator2024\\BaseGame\\Player.cpp",
+              "RelativeToolTip": "BaseGame\\Player.cpp",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAAAgAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-08-13T11:25:16.43Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Dialogue.cpp",
+              "DocumentMoniker": "C:\\Users\\aherr\\Desktop\\VisualStudio Games\\FishingSim2024\\FishingSimulator2024\\BaseGame\\Dialogue.cpp",
+              "RelativeDocumentMoniker": "BaseGame\\Dialogue.cpp",
+              "ToolTip": "C:\\Users\\aherr\\Desktop\\VisualStudio Games\\FishingSim2024\\FishingSimulator2024\\BaseGame\\Dialogue.cpp",
+              "RelativeToolTip": "BaseGame\\Dialogue.cpp",
+              "ViewState": "AgIAAOsOAAAAAAAAAAAAANwOAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-08-13T11:14:47.189Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Character.cpp",
+              "DocumentMoniker": "C:\\Users\\aherr\\Desktop\\VisualStudio Games\\FishingSim2024\\FishingSimulator2024\\BaseGame\\Character.cpp",
+              "RelativeDocumentMoniker": "BaseGame\\Character.cpp",
+              "ToolTip": "C:\\Users\\aherr\\Desktop\\VisualStudio Games\\FishingSim2024\\FishingSimulator2024\\BaseGame\\Character.cpp",
+              "RelativeToolTip": "BaseGame\\Character.cpp",
+              "ViewState": "AgIAANsAAAAAAAAAAAAAAOUAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-08-12T21:57:25.599Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Background.h",
+              "DocumentMoniker": "C:\\Users\\aherr\\Desktop\\VisualStudio Games\\FishingSim2024\\FishingSimulator2024\\BaseGame\\Background.h",
+              "RelativeDocumentMoniker": "BaseGame\\Background.h",
+              "ToolTip": "C:\\Users\\aherr\\Desktop\\VisualStudio Games\\FishingSim2024\\FishingSimulator2024\\BaseGame\\Background.h",
+              "RelativeToolTip": "BaseGame\\Background.h",
+              "ViewState": "AgIAAG4AAAAAAAAAAAAkwHsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-08-12T21:52:24.51Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Background.cpp",
+              "DocumentMoniker": "C:\\Users\\aherr\\Desktop\\VisualStudio Games\\FishingSim2024\\FishingSimulator2024\\BaseGame\\Background.cpp",
+              "RelativeDocumentMoniker": "BaseGame\\Background.cpp",
+              "ToolTip": "C:\\Users\\aherr\\Desktop\\VisualStudio Games\\FishingSim2024\\FishingSimulator2024\\BaseGame\\Background.cpp",
+              "RelativeToolTip": "BaseGame\\Background.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAHgDAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-08-12T21:51:47.94Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+﻿  Level.cpp
+  main.cpp
+C:\Users\aherr\OneDrive - Abertay University\Desktop\Games\VisualStudio Games\FishingSimulator2024\BaseGame\main.cpp(116,36): warning C4326: return type of 'main' should be 'int' instead of 'void'
+  Generating Code...
+  BaseGame.vcxproj -> C:\Users\aherr\OneDrive - Abertay University\Desktop\Games\VisualStudio Games\FishingSimulator2024\Debug\BaseGame.exe

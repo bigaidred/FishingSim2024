@@ -1,0 +1,68 @@
+﻿  Background.cpp
+  Animation.cpp
+  Collision.cpp
+  GameObject.cpp
+  GameState.cpp
+  Input.cpp
+C:\Users\aherr\Desktop\VisualStudio Games\FishingSim2024\FishingSimulator2024\BaseGame\BaseClasses\Input.cpp(18,20): warning C4018: '<': signed/unsigned mismatch
+  Level.cpp
+  Music.cpp
+  Sound.cpp
+  SoundManager.cpp
+C:\Users\aherr\Desktop\VisualStudio Games\FishingSim2024\FishingSimulator2024\BaseGame\BaseClasses\SoundManager.cpp(30,20): warning C4018: '<': signed/unsigned mismatch
+C:\Users\aherr\Desktop\VisualStudio Games\FishingSim2024\FishingSimulator2024\BaseGame\BaseClasses\SoundManager.cpp(43,20): warning C4018: '<': signed/unsigned mismatch
+C:\Users\aherr\Desktop\VisualStudio Games\FishingSim2024\FishingSimulator2024\BaseGame\BaseClasses\SoundManager.cpp(58,20): warning C4018: '<': signed/unsigned mismatch
+C:\Users\aherr\Desktop\VisualStudio Games\FishingSim2024\FishingSimulator2024\BaseGame\BaseClasses\SoundManager.cpp(80,20): warning C4018: '<': signed/unsigned mismatch
+  Button.cpp
+  Character.cpp
+  Cursor.cpp
+C:\Users\aherr\Desktop\VisualStudio Games\FishingSim2024\FishingSimulator2024\BaseGame\Cursor.cpp(30,63): warning C4244: 'argument': conversion from 'int' to 'T', possible loss of data
+C:\Users\aherr\Desktop\VisualStudio Games\FishingSim2024\FishingSimulator2024\BaseGame\Cursor.cpp(30,63): warning C4244:         with
+C:\Users\aherr\Desktop\VisualStudio Games\FishingSim2024\FishingSimulator2024\BaseGame\Cursor.cpp(30,63): warning C4244:         [
+C:\Users\aherr\Desktop\VisualStudio Games\FishingSim2024\FishingSimulator2024\BaseGame\Cursor.cpp(30,63): warning C4244:             T=float
+C:\Users\aherr\Desktop\VisualStudio Games\FishingSim2024\FishingSimulator2024\BaseGame\Cursor.cpp(30,63): warning C4244:         ]
+C:\Users\aherr\Desktop\VisualStudio Games\FishingSim2024\FishingSimulator2024\BaseGame\Cursor.cpp(30,43): warning C4244: 'argument': conversion from 'int' to 'T', possible loss of data
+C:\Users\aherr\Desktop\VisualStudio Games\FishingSim2024\FishingSimulator2024\BaseGame\Cursor.cpp(30,43): warning C4244:         with
+C:\Users\aherr\Desktop\VisualStudio Games\FishingSim2024\FishingSimulator2024\BaseGame\Cursor.cpp(30,43): warning C4244:         [
+C:\Users\aherr\Desktop\VisualStudio Games\FishingSim2024\FishingSimulator2024\BaseGame\Cursor.cpp(30,43): warning C4244:             T=float
+C:\Users\aherr\Desktop\VisualStudio Games\FishingSim2024\FishingSimulator2024\BaseGame\Cursor.cpp(30,43): warning C4244:         ]
+  DayLevel.cpp
+C:\Users\aherr\Desktop\VisualStudio Games\FishingSim2024\FishingSimulator2024\BaseGame\DayLevel.cpp(16,12): warning C4244: 'argument': conversion from 'time_t' to 'unsigned int', possible loss of data
+C:\Users\aherr\Desktop\VisualStudio Games\FishingSim2024\FishingSimulator2024\BaseGame\DayLevel.cpp(456,33): warning C4018: '<': signed/unsigned mismatch
+C:\Users\aherr\Desktop\VisualStudio Games\FishingSim2024\FishingSimulator2024\BaseGame\DayLevel.cpp(582,32): warning C4018: '<': signed/unsigned mismatch
+C:\Users\aherr\Desktop\VisualStudio Games\FishingSim2024\FishingSimulator2024\BaseGame\DayLevel.cpp(685,21): warning C4018: '<': signed/unsigned mismatch
+C:\Users\aherr\Desktop\VisualStudio Games\FishingSim2024\FishingSimulator2024\BaseGame\DayLevel.cpp(715,20): warning C4018: '<': signed/unsigned mismatch
+C:\Users\aherr\Desktop\VisualStudio Games\FishingSim2024\FishingSimulator2024\BaseGame\DayLevel.cpp(728,21): warning C4018: '<': signed/unsigned mismatch
+C:\Users\aherr\Desktop\VisualStudio Games\FishingSim2024\FishingSimulator2024\BaseGame\DayLevel.cpp(759,22): warning C4018: '<': signed/unsigned mismatch
+C:\Users\aherr\Desktop\VisualStudio Games\FishingSim2024\FishingSimulator2024\BaseGame\DayLevel.cpp(792,32): warning C4018: '<': signed/unsigned mismatch
+C:\Users\aherr\Desktop\VisualStudio Games\FishingSim2024\FishingSimulator2024\BaseGame\DayLevel.cpp(834,32): warning C4018: '<': signed/unsigned mismatch
+C:\Users\aherr\Desktop\VisualStudio Games\FishingSim2024\FishingSimulator2024\BaseGame\DayLevel.cpp(855,32): warning C4018: '<': signed/unsigned mismatch
+  Dialogue.cpp
+  EndScreen.cpp
+  Fish.cpp
+C:\Users\aherr\Desktop\VisualStudio Games\FishingSim2024\FishingSimulator2024\BaseGame\Fish.cpp(19,13): warning C4553: '==': result of expression not used; did you intend '='?
+C:\Users\aherr\Desktop\VisualStudio Games\FishingSim2024\FishingSimulator2024\BaseGame\Fish.cpp(75,31): warning C4244: 'argument': conversion from 'int' to 'T', possible loss of data
+C:\Users\aherr\Desktop\VisualStudio Games\FishingSim2024\FishingSimulator2024\BaseGame\Fish.cpp(75,31): warning C4244:         with
+C:\Users\aherr\Desktop\VisualStudio Games\FishingSim2024\FishingSimulator2024\BaseGame\Fish.cpp(75,31): warning C4244:         [
+C:\Users\aherr\Desktop\VisualStudio Games\FishingSim2024\FishingSimulator2024\BaseGame\Fish.cpp(75,31): warning C4244:             T=float
+C:\Users\aherr\Desktop\VisualStudio Games\FishingSim2024\FishingSimulator2024\BaseGame\Fish.cpp(75,31): warning C4244:         ]
+C:\Users\aherr\Desktop\VisualStudio Games\FishingSim2024\FishingSimulator2024\BaseGame\Fish.cpp(75,28): warning C4244: 'argument': conversion from 'int' to 'T', possible loss of data
+C:\Users\aherr\Desktop\VisualStudio Games\FishingSim2024\FishingSimulator2024\BaseGame\Fish.cpp(75,28): warning C4244:         with
+C:\Users\aherr\Desktop\VisualStudio Games\FishingSim2024\FishingSimulator2024\BaseGame\Fish.cpp(75,28): warning C4244:         [
+C:\Users\aherr\Desktop\VisualStudio Games\FishingSim2024\FishingSimulator2024\BaseGame\Fish.cpp(75,28): warning C4244:             T=float
+C:\Users\aherr\Desktop\VisualStudio Games\FishingSim2024\FishingSimulator2024\BaseGame\Fish.cpp(75,28): warning C4244:         ]
+  Interactable.cpp
+  main.cpp
+C:\Users\aherr\Desktop\VisualStudio Games\FishingSim2024\FishingSimulator2024\BaseGame\main.cpp(117,6): warning C4326: return type of 'main' should be 'int' instead of 'void'
+  Map.cpp
+  Compiling...
+  Menu.cpp
+  MoveBox.cpp
+  Player.cpp
+  TextBox.cpp
+  Generating code
+  573 of 592 functions (96.8%) were compiled, the rest were copied from previous compilation.
+    0 functions were new in current compilation
+    1 functions had inline decision re-evaluated but remain unchanged
+  Finished generating code
+  BaseGame.vcxproj -> C:\Users\aherr\Desktop\VisualStudio Games\FishingSim2024\FishingSimulator2024\Release\BaseGame.exe
